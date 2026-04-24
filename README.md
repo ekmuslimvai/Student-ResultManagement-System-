@@ -114,3 +114,4 @@ Includes:
 * Session management & authentication
 * AJAX integration for dynamic UI
 * Database design and relational mapping
+ 
